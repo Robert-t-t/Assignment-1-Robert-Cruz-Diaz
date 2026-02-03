@@ -4,15 +4,15 @@ int isWhiteSpace(int ch){
     /* int ch: a integer that holds a character ASCII value.
      *
      * Goal of this helper function is to check that that character ASCII value is:
-     * space, tab, newline, vertical tab, form feed, carriage.
+     * space, tab, newline.
      *
      * As a file could hold these cases.
      */
 
 
 
-    //ASCII whitespace: space, tab, newline, vertical tab, form feed, carriage return
-    return ch == 32 || ch == 9 || ch == 10 || ch == 11 || ch == 12 || ch == 13;
+    //ASCII whitespace: space, tab, newline, vertical tab.
+    return ch == 32 || ch == 9 || ch == 10;
 }
 
 
